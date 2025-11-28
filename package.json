@@ -1,0 +1,37 @@
+{
+  "name": "mock-vault-backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "listener": "ts-node src/listener.ts",
+    "hh:compile": "npx hardhat compile",
+    "hh:deploy:sepolia": "npx hardhat run --network sepolia scripts/deploy.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^8.0.1",
+    "dotenv": "^16.0.0",
+    "ethers": "^5.7.2",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "hardhat": "^2.17.0",
+    "@nomiclabs/hardhat-ethers": "^2.1.12",
+    "@openzeppelin/contracts": "^5.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.4.2",
+    "@types/jsonwebtoken": "^9.0.2",
+    "@types/uuid": "^9.0.2",
+    "@types/better-sqlite3": "^7.0.0"
+    ,"@types/body-parser": "^1.19.2",
+    "@types/dotenv": "^8.2.0"
+  }
+}

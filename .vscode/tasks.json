@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run the mock vault backend",
+			"type": "shell",
+			"command": "npm start",
+			"args": [],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
